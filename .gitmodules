@@ -1,0 +1,3 @@
+[submodule "EazyByts"]
+    path = EazyByts
+    url = https://github.com/BhDangi/EazyByts.git
